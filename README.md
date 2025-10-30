@@ -1,0 +1,1 @@
+# vendor_xiaomi_peridot_miuicamera
